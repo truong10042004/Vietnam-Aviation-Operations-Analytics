@@ -1,0 +1,127 @@
+airport_iata,city_name,country_code,lat,lon,region,is_vietnam
+BMV,Buon Ma Thuot,VN,12.6683,108.12,Vietnam (Domestic),1
+CXR,Nha Trang (Cam Ranh),VN,11.9982,109.219,Vietnam (Domestic),1
+DAD,Da Nang,VN,16.0439,108.199,Vietnam (Domestic),1
+DIN,Dien Bien Phu,VN,21.3975,103.008,Vietnam (Domestic),1
+DLI,Da Lat,VN,11.75,108.367,Vietnam (Domestic),1
+HAN,Hanoi,VN,21.2212,105.807,Vietnam (Domestic),1
+HPH,Hai Phong,VN,20.8194,106.725,Vietnam (Domestic),1
+HUI,Hue,VN,16.4015,107.703,Vietnam (Domestic),1
+PQC,Phu Quoc,VN,10.227,103.967,Vietnam (Domestic),1
+PXU,Pleiku,VN,14.0045,108.017,Vietnam (Domestic),1
+SGN,Ho Chi Minh City,VN,10.8188,106.652,Vietnam (Domestic),1
+TBB,Tuy Hoa,VN,13.0496,109.334,Vietnam (Domestic),1
+THD,Thanh Hoa,VN,19.9017,105.4678,Vietnam (Domestic),1
+UIH,Quy Nhon,VN,13.955,109.042,Vietnam (Domestic),1
+VCA,Can Tho,VN,10.0851,105.712,Vietnam (Domestic),1
+VCL,Chu Lai (Quang Nam),VN,15.4033,108.706,Vietnam (Domestic),1
+VCS,Con Dao,VN,8.73183,106.633,Vietnam (Domestic),1
+VDH,Dong Hoi,VN,17.515,106.59055,Vietnam (Domestic),1
+VDO,Van Don,VN,21.11775,107.41681,Vietnam (Domestic),1
+VII,Vinh,VN,18.7376,105.671,Vietnam (Domestic),1
+ADD,Addis Ababa,ET,8.9779,38.7993,Africa,0
+AMD,Ahmedabad,IN,23.0772,72.6347,South & Central Asia,0
+AMS,Amsterdam,NL,52.3086,4.76389,Europe,0
+ASB,Ashgabat,TM,37.9868,58.361,South & Central Asia,0
+AUH,Abu Dhabi,AE,24.433,54.6511,Middle East,0
+AUS,Austin,US,30.1945,-97.6699,North America,0
+BKI,Kota Kinabalu,MY,5.93721,116.051,Southeast Asia,0
+BKK,Bangkok (Suvarnabhumi),TH,13.6811,100.747,Southeast Asia,0
+BLR,Bangalore,IN,13.1979,77.7063,South & Central Asia,0
+BNE,Brisbane City,AU,-27.3842,153.117,Oceania,0
+BOM,Mumbai,IN,19.0887,72.8679,South & Central Asia,0
+BQS,Blagoveschensk,RU,50.4254,127.412,Europe,0
+BWN,Bandar Seri Begawan,BN,4.9442,114.928,Southeast Asia,0
+CAN,Guangzhou,CN,23.3924,113.299,Northeast Asia,0
+CCU,Kolkata,IN,22.6547,88.4467,South & Central Asia,0
+CDG,Paris,FR,49.0128,2.55,Europe,0
+CEB,Lapu-Lapu City,PH,10.3075,123.979,Southeast Asia,0
+CGK,Jakarta,ID,-6.12557,106.656,Southeast Asia,0
+CGO,Zhengzhou,CN,34.5197,113.841,Northeast Asia,0
+CKG,Chongqing,CN,29.7192,106.642,Northeast Asia,0
+CNX,Chiangmai,TH,18.7668,98.9626,Southeast Asia,0
+COK,Kochi,IN,10.152,76.4019,South & Central Asia,0
+CPH,Copenhagen,DK,55.6179,12.656,Europe,0
+CSX,Changsha,CN,28.1892,113.22,Northeast Asia,0
+CTS,Chitose / Tomakomai,JP,42.7752,141.692,Northeast Asia,0
+DAC,Dhaka,BD,23.84335,90.39778,South & Central Asia,0
+DEL,New Delhi,IN,28.5665,77.1031,South & Central Asia,0
+DMK,Bangkok (Don Mueang),TH,13.9126,100.607,Southeast Asia,0
+DOH,Doha,QA,25.27306,51.60806,Middle East,0
+DPS,Bali (Denpasar),ID,-8.74817,115.167,Southeast Asia,0
+DWC,Jebel Ali,AE,24.89667,55.16139,Middle East,0
+DXB,Dubai,AE,25.2528,55.3644,Middle East,0
+FOC,Fuzhou,CN,25.9351,119.663,Northeast Asia,0
+FRA,Frankfurt-am-Main,DE,50.0264,8.54313,Europe,0
+FSZ,Makinohara / Shimada,JP,34.79604,138.18774,Northeast Asia,0
+FUK,Fukuoka,JP,33.5859,130.451,Northeast Asia,0
+GAY,Gaya,IN,24.7443,84.9512,South & Central Asia,0
+HAK,Haikou,CN,19.9349,110.459,Northeast Asia,0
+HFE,Hefei,CN,31.78,117.298,Northeast Asia,0
+HGH,Hangzhou,CN,30.2295,120.434,Northeast Asia,0
+HIJ,Hiroshima,JP,34.4361,132.919,Northeast Asia,0
+HKG,Hong Kong,HK,22.3089,113.915,Northeast Asia,0
+HKT,Phuket,TH,8.1132,98.3169,Southeast Asia,0
+HND,Tokyo (Haneda),JP,35.5523,139.78,Northeast Asia,0
+HYD,Hyderabad,IN,17.23132,78.42986,South & Central Asia,0
+ICN,Seoul (Incheon),KR,37.4691,126.451,Northeast Asia,0
+IKT,Irkutsk,RU,52.268,104.389,Europe,0
+IST,Istanbul,TR,41.27528,28.75194,Middle East,0
+IZO,Izumo,JP,35.4136,132.89,Northeast Asia,0
+JHB,Senai,MY,1.64131,103.67,Southeast Asia,0
+KHH,Kaohsiung City,TW,22.5771,120.35,Northeast Asia,0
+KHV,Khabarovsk,RU,48.528,135.188,Europe,0
+KIX,Osaka,JP,34.4273,135.244,Northeast Asia,0
+KMG,Kunming,CN,25.10194,102.92917,Northeast Asia,0
+KOS,Sihanukville,KH,10.5797,103.637,Southeast Asia,0
+KTI,Phnom Penh (Techo),KH,11.36292,104.91661,Southeast Asia,0
+KUL,Kuala Lumpur,MY,2.74558,101.71,Southeast Asia,0
+KWE,Guiyang,CN,26.5385,106.801,Northeast Asia,0
+KWL,Guilin City,CN,25.2181,110.039,Northeast Asia,0
+LCA,Larnarca,CY,34.8751,33.6249,Europe,0
+LHR,London,GB,51.4706,-0.46194,Europe,0
+LHW,Lanzhou,CN,36.5152,103.62,Northeast Asia,0
+LJG,Lijiang,CN,26.68,100.246,Northeast Asia,0
+LPQ,Luang Phabang,LA,19.8973,102.161,Southeast Asia,0
+MEL,Melbourne,AU,-37.6733,144.843,Oceania,0
+MFM,Taipa,MO,22.1496,113.592,Northeast Asia,0
+MNL,Manila,PH,14.5086,121.02,Southeast Asia,0
+MSY,New Orleans,US,29.9934,-90.258,North America,0
+MUC,Munich,DE,48.3538,11.7861,Europe,0
+MXP,Milan,IT,45.6306,8.72811,Europe,0
+NGB,Ningbo,CN,29.8267,121.462,Northeast Asia,0
+NGO,Nagoya,JP,34.8584,136.805,Northeast Asia,0
+NKG,Nanjing,CN,31.742,118.862,Northeast Asia,0
+NNG,Nanning,CN,22.6083,108.172,Northeast Asia,0
+NRT,Tokyo (Narita),JP,35.7647,140.386,Northeast Asia,0
+OMA,Omaha,US,41.3032,-95.8941,North America,0
+PEK,Beijing (Capital),CN,40.0801,116.585,Northeast Asia,0
+PEN,Penang,MY,5.29714,100.277,Southeast Asia,0
+PER,Perth,AU,-31.94028,115.96694,Oceania,0
+PKX,Beijing (Daxing),CN,39.50917,116.41055,Northeast Asia,0
+PUS,Busan,KR,35.1795,128.938,Northeast Asia,0
+PVG,Shanghai,CN,31.1434,121.805,Northeast Asia,0
+RGN,Yangon,MM,16.9073,96.1332,Southeast Asia,0
+RMQ,Taichung City,TW,24.2647,120.621,Northeast Asia,0
+RSW,Fort Myers,US,26.5362,-81.7552,North America,0
+SAI,Siem Reap,KH,13.37528,104.22083,Southeast Asia,0
+SFO,San Francisco,US,37.619,-122.375,North America,0
+SIN,Singapore,SG,1.35019,103.994,Southeast Asia,0
+SKD,Samarkand,UZ,39.7005,66.9838,South & Central Asia,0
+SVO,Moscow,RU,55.9726,37.4146,Europe,0
+SYD,Sydney,AU,-33.9461,151.177,Oceania,0
+SZX,Shenzhen,CN,22.6393,113.811,Northeast Asia,0
+TAE,Daegu-si,KR,35.8941,128.659,Northeast Asia,0
+TAO,Qingdao,CN,36.36196,120.088,Northeast Asia,0
+TFU,Chengdu,CN,30.3125,104.4414,Northeast Asia,0
+TLV,Tel Aviv Yafo,IL,32.0114,34.8867,Middle East,0
+TNA,Jinan,CN,36.8572,117.216,Northeast Asia,0
+TPE,Taipei,TW,25.0777,121.233,Northeast Asia,0
+UBN,Ulaan Baatar,MN,47.65158,106.82177,Northeast Asia,0
+UNK,Unknown,UNK,,,Unknown,0
+VTE,Vientiane,LA,17.9883,102.563,Southeast Asia,0
+WNZ,Wenzhou,CN,27.9122,120.852,Northeast Asia,0
+WUH,Wuhan,CN,30.7838,114.208,Northeast Asia,0
+XIY,Xianyang,CN,34.4471,108.752,Northeast Asia,0
+XMN,Xiamen,CN,24.544,118.128,Northeast Asia,0
+YIH,Yichang,CN,30.55655,111.47999,Northeast Asia,0

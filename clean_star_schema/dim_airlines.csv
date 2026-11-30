@@ -1,0 +1,73 @@
+airline_iata,airline_name,carrier_group,airline_country,is_vietnam_carrier
+3U,Sichuan Airlines,International Full-Service,CN,0
+5J,Cebu Pacific,International Low-Cost,PH,0
+6E,IndiGo,International Low-Cost,IN,0
+7C,Jeju Air,International Low-Cost,KR,0
+8M,Myanmar Airways International,International Full-Service,MM,0
+9C,Spring Airlines,International Low-Cost,CN,0
+9G,Sun PhuQuoc Airways,Vietnam Leisure,VN,1
+9H,Air Changan,International Low-Cost,CN,0
+AE,Mandarin Airlines,International Full-Service,TW,0
+AF,Air France,International Full-Service,FR,0
+AI,Air India,International Full-Service,IN,0
+AK,AirAsia,International Low-Cost,MY,0
+BI,Royal Brunei Airlines,International Full-Service,BN,0
+BL,Pacific Airlines,Vietnam Low-Cost,VN,1
+BR,EVA Air,International Full-Service,TW,0
+BX,Air Busan,International Low-Cost,KR,0
+CA,Air China,International Full-Service,CN,0
+CI,China Airlines,International Full-Service,TW,0
+CX,Cathay Pacific,International Full-Service,HK,0
+CZ,China Southern Airlines,International Full-Service,CN,0
+DR,Ruili Airlines,International Low-Cost,CN,0
+EK,Emirates,International Full-Service,AE,0
+ET,Ethiopian Airlines,International Full-Service,ET,0
+EU,Chengdu Airlines,International Low-Cost,CN,0
+EY,Etihad Airways,International Full-Service,AE,0
+FD,Thai AirAsia,International Low-Cost,TH,0
+GX,GX Airlines,International Low-Cost,CN,0
+GY,Colorful Guizhou Airlines,International Low-Cost,CN,0
+HO,Juneyao Air,International Full-Service,CN,0
+HU,Hainan Airlines,International Full-Service,CN,0
+HX,Hong Kong Airlines,International Full-Service,HK,0
+IO,IrAero,International Full-Service,RU,0
+IZ,Arkia Israeli Airlines,International Low-Cost,IL,0
+JD,Beijing Capital Airlines,International Low-Cost,CN,0
+JL,Japan Airlines,International Full-Service,JP,0
+JQ,Jetstar Airways,International Low-Cost,AU,0
+JX,STARLUX Airlines,International Full-Service,TW,0
+K6,Air Cambodia,International Full-Service,KH,0
+KE,Korean Air,International Full-Service,KR,0
+M0,Aero Mongolia,International Full-Service,MN,0
+MF,XiamenAir,International Full-Service,CN,0
+MH,Malaysia Airlines,International Full-Service,MY,0
+MU,China Eastern Airlines,International Full-Service,CN,0
+NH,All Nippon Airways (ANA),International Full-Service,JP,0
+NX,Air Macau,International Full-Service,MO,0
+OD,Batik Air Malaysia,International Full-Service,MY,0
+OM,MIAT Mongolian Airlines,International Full-Service,MN,0
+OQ,Chongqing Airlines,International Full-Service,CN,0
+OZ,Asiana Airlines,International Full-Service,KR,0
+PN,West Air (China),International Low-Cost,CN,0
+PR,Philippine Airlines,International Full-Service,PH,0
+QG,Citilink,International Low-Cost,ID,0
+QH,Bamboo Airways,Vietnam Full-Service,VN,1
+QR,Qatar Airways,International Full-Service,QA,0
+QV,Lao Airlines,International Full-Service,LA,0
+QW,Qingdao Airlines,International Low-Cost,CN,0
+SC,Shandong Airlines,International Full-Service,CN,0
+SQ,Singapore Airlines,International Full-Service,SG,0
+SU,Aeroflot,International Full-Service,RU,0
+T5,Turkmenistan Airlines,International Full-Service,TM,0
+TG,Thai Airways International,International Full-Service,TH,0
+TK,Turkish Airlines,International Full-Service,TR,0
+TR,Scoot,International Low-Cost,SG,0
+TW,T'way Air,International Low-Cost,KR,0
+UA,United Airlines,International Full-Service,US,0
+UO,HK Express,International Low-Cost,HK,0
+VJ,Vietjet Air,Vietnam Low-Cost,VN,1
+VN,Vietnam Airlines,Vietnam Full-Service,VN,1
+VU,Vietravel Airlines,Vietnam Low-Cost,VN,1
+VZ,Thai Vietjet Air,International Low-Cost,TH,0
+Z2,Philippines AirAsia,International Low-Cost,PH,0
+ZH,Shenzhen Airlines,International Full-Service,CN,0
